@@ -1,0 +1,6 @@
+firmware/
+  ├── uno/
+  │     ├── 1.0.0/firmware.hex
+  │     └── 1.1.0/firmware.hex
+  ├── mega/
+  │     └── 2.0.0/firmware.hex
